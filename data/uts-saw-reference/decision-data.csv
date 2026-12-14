@@ -1,0 +1,6 @@
+feature_id,feature_name,feature_description,user_impact,business_value,validation_value,development_effort,technical_risk,dependencies
+F01,Manajemen Kolam dan Siklus Budidaya,"Mendaftarkan kolam, memulai dan mengakhiri siklus budidaya, mencatat metadata siklus (luas kolam, tanggal tebar, jumlah benih, rata-rata berat benih), serta menampilkan status siklus aktif per kolam.",4,5,4,12,2,
+F02,Pencatatan Pakan Harian,"Mencatat setiap pemberian pakan pada siklus aktif (tanggal, jenis pakan, perkiraan jumlah dalam kg, catatan singkat) dan menampilkan ringkasan pakan harian dan per siklus.",5,4,5,4,1,F01
+F03,Pencatatan Mortalitas Ikan,"Mencatat kejadian kematian ikan pada siklus aktif (jumlah ekor, dugaan penyebab, tanggal) serta menampilkan akumulasi mortalitas dan angka kelangsungan hidup (survival rate) indikatif.",4,3,4,5,2,F01
+F04,Pemantauan Pertumbuhan Ikan,"Mencatat hasil sampling berkala (jumlah ikan sampel, rata-rata berat dalam gram) dan menampilkan tren rata-rata berat tubuh ikan sepanjang siklus aktif.",4,3,3,7,2,F01
+F05,Rekapitulasi Panen dan Biaya Produksi,"Pada akhir siklus, merangkum total jumlah dan biaya pakan, catatan mortalitas, biomassa panen (diinput manual), serta perkiraan biaya pakan per kilogram ikan panen.",3,5,3,8,3,F01;F02;F03

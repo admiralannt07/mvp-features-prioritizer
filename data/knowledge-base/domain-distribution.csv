@@ -1,0 +1,341 @@
+distribution_type,value,record_count
+dataset,D1,979
+dataset,D2,4993
+dataset,D3,1292
+dataset,D4,1520
+dataset,D5,70
+project_context,Unified Laboratory Informatics Platform (ULIP),749
+project_context,Unspecified System,521
+project_context,Advanced Laboratory Information Management System (ALIMS),422
+project_context,ATM System,206
+project_context,School/College Management System,179
+project_context,Student Course Registration System,174
+project_context,Laboratory Information System (LIS),167
+project_context,Restaurant Finder & Owner Portal,144
+project_context,Webmail (Gmail-like),142
+project_context,A Scientific Data Management System,133
+project_context,Administrative Management System,132
+project_context,conference room scheduling and management system,111
+project_context,Movie Streaming,92
+project_context,Cinema Ticket Booking,83
+project_context,Web Order System,79
+project_context,online retail platform,77
+project_context,Digital Repository,75
+project_context,Crime and Criminal Tracking Network & Systems (CCTNS),71
+project_context,Data Package Management System,70
+project_context,Nursing Education and Clinical Placement Management System (NECPMS),70
+project_context,Streaming Platform (Netflix-like),67
+project_context,Camp Management System,65
+project_context,Zooniverse,65
+project_context,Disputes System or Disputes Application,64
+project_context,Nursing Program Scheduling System (DePaul University),64
+project_context,A Composite Specification for Disparate Systems,60
+project_context,County Government Portal,59
+project_context,Battleship Game,52
+project_context,THEMAS,52
+project_context,Booking/Transportation System,51
+project_context,Stock Portfolio & Trading App,51
+project_context,Meeting Scheduler System,48
+project_context,Big Basket E-commerce System,48
+project_context,E-commerce System,48
+project_context,insApption,48
+project_context,Restaurant Management System,48
+project_context,Nursing Program Scheduling System,46
+project_context,Sports Betting / Fantasy Sports System,45
+project_context,Restaurant Food Delivery System,44
+project_context,Realtor System or Real Estate Application,40
+project_context,Snapchat,40
+project_context,Scientific Data Management System,39
+project_context,Mobile Game (Puzzle/Arcade),39
+project_context,US DATA Act Broker (FABS/DABS),39
+project_context,Multiplayer Mahjong Game,38
+project_context,A Triumvirate of Unrelated Systems,38
+project_context,Library Management System,37
+project_context,Analytical Framework,36
+project_context,Backend Correlator System (BE system),36
+project_context,Campus Historical Sites Tour App,36
+project_context,Disputes Management System,35
+project_context,E-commerce Platform,35
+project_context,Passport Management System,34
+project_context,arbitrary label for a synthetic collection,34
+project_context,E-commerce Store,34
+project_context,Data Publishing Platform,33
+project_context,TU/e Campus Navigator,33
+project_context,Planning Poker System,32
+project_context,Music Composition/Notation System,30
+project_context,Social Media/Pinboard System,30
+project_context,Police Case Management System,30
+project_context,Life Insurance System,29
+project_context,E-Government Secure Authentication & Content Management System,29
+project_context,Event Management System or Activity Display System,28
+project_context,Recommender System,28
+project_context,Software Licensing/Activation,28
+project_context,"agency"" that deploys software ""agents"" to scan networks for these watermarked images",28
+project_context,Online Marketplace,27
+project_context,Asset and Inventory Management System,27
+project_context,LPG Booking System,26
+project_context,Video Sharing Platform,26
+project_context,ALFRED (Senior Assistant),26
+project_context,Bank Management System,25
+project_context,Blog Platform,25
+project_context,A Conglomerate of Disparate and Contradictory Systems,25
+project_context,A Secure Vehicle and Driver Verification System,25
+project_context,lead washing,24
+project_context,Correlator Monitor and Control System (CMCS),24
+project_context,Gamer Security Environment,24
+project_context,Microsoft Excel,24
+project_context,system designed for inventory,23
+project_context,Attendance Management System,23
+project_context,Customer Relationship Management (CRM) System,23
+project_context,Research Data Management / DMP Tool,23
+project_context,Secure Cloud Storage with Provable Data Possession,23
+project_context,A Disjointed Multi-System Security Specification,23
+project_context,Referências,23
+project_context,"a middleware solution focused on message monitoring, error tracking, and integration between enterprise systems",22
+project_context,A Medical Records Management System,22
+project_context,LeetCode,22
+project_context,Microsoft Forms,22
+project_context,Pharmacy Management System,22
+project_context,Real Estate Listing Portal,22
+project_context,Driver Smart Card Network System,21
+project_context,Event/Exercise Visualization Tool,21
+project_context,Task Management System,21
+project_context,Student Handbook / Campus App,21
+project_context,A Composite Specification for Disparate Systems (Network IDS & Mobile Forensics),21
+project_context,Transportation System,20
+project_context,Weather App,20
+project_context,A Behavioral Biometric Authentication System,20
+project_context,A Secure Digital Forensics and Case Management Platform,20
+project_context,A Composite Specification for a Physical Access Control System and a Network Intrusion Detection System,20
+project_context,ntegrated Network and Physical Access Control System,20
+project_context,WCS reporting system,19
+project_context,Clinical Patient Information System,19
+project_context,ATM (Automated Teller Machine) System,19
+project_context,Educational / Examination Portal,19
+project_context,Question Answering API,19
+project_context,Neurohub LIMS/ELN,19
+project_context,Online Journal / Education Portal,19
+project_context,Secure Messaging Platform,19
+project_context,A Cash Withdrawal System,18
+project_context,Blogging Platform,18
+project_context,Microsoft PowerPoint,18
+project_context,Scrum Community Website,18
+project_context,Student Attendance Management System,18
+project_context,University Asset Management,18
+project_context,Secure Cloud Storage Platform,18
+project_context,Healthcare/Patient Management System,17
+project_context,Real Estate/MLS Mobile App,17
+project_context,PayPal,17
+project_context,A Web-Based Android Malware Analysis and Secure Data Possession Platform,17
+project_context,Sistema de Gestão de Email com Filtragem Avançada de Spam,17
+project_context,Secure Communication and Threat Analysis Platform,17
+project_context,Cloud-Based Facial Recognition Security System,17
+project_context,A system with a split focus between performance management and mobile device forensics,17
+project_context,Fantasy Football League system,16
+project_context,Car Rental System,16
+project_context,Auto Claims & Repair Network,16
+project_context,A Scalable File Analysis and Reporting Platform,16
+project_context,A Driver's Test Monitoring and Route Management System,16
+project_context,A Multi-Factor Physical Access Control System,16
+project_context,Secure Music Player System,16
+project_context,PlutoMail Intelligent Email System,16
+project_context,Web Vulnerability and Integrity Scanner (WVIS),16
+project_context,Secure Wireless Data Integrity and Authentication Framework (SW-DIAF),16
+project_context,Automotive Repair Estimation System,15
+project_context,Expense Splitting App,15
+project_context,Job Portal,15
+project_context,Mobility/Query System,15
+project_context,Retail Point-of-Sale (POS) System,15
+project_context,Stock Prediction System,15
+project_context,System Requirements for Adobe Illustrator,15
+project_context,Fitness App (CrossFit),15
+project_context,Automated Tolling & Fleet Management System,15
+project_context,A Government Social Media Intelligence Platform,15
+project_context,A Blood Bank Management and Emergency Response System,15
+project_context,A Composite Specification for an Email Spam Filter and a Secure Steganography Tool,15
+project_context,Web Application Vulnerability Assessment & Reporting System (WVARS),15
+project_context,Hypervisor-Based Intrusion Detection and Automated Forensics System,15
+project_context,A Tale of Two Systems,15
+project_context,Campus Network Anomaly Detection and Response (CANDAR) System,15
+project_context,Scientific Data Management System (SDMS),15
+project_context,E-store,14
+project_context,Airline Booking System,14
+project_context,College Management System,14
+project_context,Command-Line Interface (CLI) System,14
+project_context,Pharmacy/Inventory Management System,14
+project_context,Social Networking/Messaging System,14
+project_context,Software Installation/Licensing System,14
+project_context,Recycling Locator,14
+project_context,"Aegis"" Insurance Fraud Detection Platform",14
+project_context,An Automated Network Security and Incident Response System,14
+project_context,A Foundational Quality Attributes Specification for a Digital Signature and Tag Management System.,14
+project_context,Smart Access Control Keypad,14
+project_context,Employee Identification and Monitoring System,14
+project_context,a scheduling system for the DePaul TeleServices Center,13
+project_context,E-learning Platform,13
+project_context,Email System,13
+project_context,HVAC Diagnostic Tool,13
+project_context,Video Platform/Streaming Service,13
+project_context,A Foundational Specification for a Secure Bluetooth-Enabled Data Management System,13
+project_context,An employee payroll system and a blockchain-based KYC verification platform for customers,13
+project_context,A system with a split purpose between a machine learning-based network anomaly detector and a cryptographic group signature scheme,13
+project_context,financial budgeting system,12
+project_context,Restaurant Tablet Ordering System.,12
+project_context,Tech Support Q&A System,12
+project_context,Digital Wellbeing App,12
+project_context,Foodie App / Restaurant Delivery System,12
+project_context,PayPal-like Payment System,12
+project_context,Crowdsourced Transportation Routes,12
+project_context,A Composite Specification for Disparate Systems (Anonymous Whistle-blowing and Network Analysis),12
+project_context,The Case of the Two Systems,12
+project_context,Intelligent Bus Fleet Management System,12
+project_context,Maternal and Infant Longitudinal Health Record System,12
+project_context,Rapid Visual Screening of Buildings for Potential Seismic Hazards,12
+project_context,(SMART) criteria,11
+project_context,Agent Communication System,11
+project_context,Astrology App,11
+project_context,Car Information System,11
+project_context,Content Rating System,11
+project_context,Database Management System,11
+project_context,Document Scanner App,11
+project_context,Ebook Reader App,11
+project_context,Generic Control System,11
+project_context,Intra-Mailing/File Transfer System,11
+project_context,Patient Management / EHR System,11
+project_context,Real Estate System,11
+project_context,Snapchat Clone/Social Media App,11
+project_context,LPG Services Portal,11
+project_context,A Network-Based Cryptojacking Detection System,11
+project_context,A Host-Based Cryptojacking Detection System,11
+project_context,A Secure Healthcare Information System with Multi-Modal Authentication,11
+project_context,An Emergency Medical Service (EMS) Alert and Response System,11
+project_context,Cloud-Based Video Analytics Platform,11
+project_context,A Crisis of Cohesion,11
+project_context,video content is downloaded,11
+project_context,Digital Rights Management (DRM) system for video content,11
+project_context,Audio Steganography System,11
+project_context,Job to be Done Guardian,11
+project_context,A Doughnut Ordering System,10
+project_context,Agricultural E-commerce Platform,10
+project_context,APAF System,10
+project_context,ATM / Point-of-Sale (POS) System,10
+project_context,College-Specific System,10
+project_context,Digital Repository/Library System,10
+project_context,Messaging/Communication System,10
+project_context,Tactical Control System (TCS),10
+project_context,Train Information System,10
+project_context,Travel and Tourism Platform,10
+project_context,VivaVideo App,10
+project_context,Institutional Research Data Repository,10
+project_context,Web Browser,10
+project_context,WhatsApp,10
+project_context,Web Vulnerability Scanning Tool,10
+project_context,Secure Anonymous Group (SAG) System,10
+project_context,An Investigative Open-Source Intelligence (OSINT) Platform for PII Aggregation,10
+project_context,A Foundational Specification for an Anomaly Detection System,10
+project_context,Network Security Firewall,10
+project_context,MedX Mobile Device Management System,10
+project_context,food service or restaurant industry,9
+project_context,Mobility/Travel System,9
+project_context,Music Recommendation System,9
+project_context,Phone Clone App,9
+project_context,A Mobile Monitoring Application for Parental Oversight,9
+project_context,Sistema de Comunicação Segura e Esteganografia,9
+project_context,Digital Rights Management (DRM) system for secure video playback,9
+project_context,Secure Messaging and Data Embedding System,9
+project_context,Cafeteria Ordering System,8
+project_context,Online System Topic Brainstorming,8
+project_context,Course Registration System.,8
+project_context,Digital Library / Academic Journal System,8
+project_context,Gambler Agent Online Game,8
+project_context,Home Automation/IoT System,8
+project_context,Medical Diagnosis / Symptom Checker System,8
+project_context,Physical Access Control System,8
+project_context,Recipe Recommendation System,8
+project_context,Transportation Booking System,8
+project_context,ArchivesSpace,8
+project_context,Data Warehouse System,8
+project_context,The Rogue Node Quarantine Project,8
+project_context,A Federated Health Information Exchange (HIE) System,8
+project_context,Intelligent Construction Cost Estimation System,8
+project_context,National Maternal and Child Health Platform,8
+project_context,Client KYC Management Platform,8
+project_context,Blockchain Land Registry System,8
+project_context,EARS & SMART,8
+project_context,Public Insight and Trend Monitoring System (PITMS),8
+project_context,the Flea Market System,7
+project_context,Platform-Independent Software System,7
+project_context,Hospital Management System,7
+project_context,Online Matrimonial Portal,7
+project_context,Swiggy Clone App / Food Delivery System,7
+project_context,User Account System,7
+project_context,Freecharge Payments,7
+project_context,Real-time Translation App,7
+project_context,Criminal Identification and Record Management System,7
+project_context,A Foundational Specification for a Secure Multi-User System,7
+project_context,Laptop Asset Management System,7
+project_context,Intrusion Detection and DDoS Mitigation System,7
+project_context,Maternal and Infant Healthcare Management System,7
+project_context,eal-Time Fraud Detection Platform,7
+project_context,Standalone Malware Analysis and Reporting Toolkit (SMART),7
+project_context,Online Voting System,6
+project_context,E-commerce Logistics System,6
+project_context,Smart Traffic Management (STM) Website,6
+project_context,Wind Power Plant Monitoring System,6
+project_context,VivaVideo Video Editor,6
+project_context,Workforce Roster Management,6
+project_context,A Digital Forensics and Case Management System,6
+project_context,Network Traffic Analysis Platform,6
+project_context,Digital Image Watermarking Platform,6
+project_context,mobile application that requires an internet connection,5
+project_context,CampusTourApp,5
+project_context,ABS System,5
+project_context,Educational Fraction Game,5
+project_context,Public Health Surveillance System,5
+project_context,Stock/Trading System,5
+project_context,Skype,5
+project_context,VS Code Remote/Server,5
+project_context,Digital Watermarking and Verification System,5
+project_context,Voice-Activated Command System,5
+project_context,Supermarket Operations System,4
+project_context,Data Management System,4
+project_context,Image Editing Tool,4
+project_context,Ride Hailing/Booking System,4
+project_context,Route Optimization System,4
+project_context,Social Messaging System,4
+project_context,Disputes Application,4
+project_context,Quora,4
+project_context,Student Biometric System,4
+project_context,P-Uncertain (DREX-API),4
+project_context,Robust Digital Watermarking System,4
+project_context,Voice Command System,4
+project_context,Municipal Stand Management System,4
+project_context,Identity Theft Detection and Response System,4
+project_context,Online Safety and Malware Analysis Platform,4
+project_context,Online Registration System,3
+project_context,E-Store System,3
+project_context,Digital Art/Drawing Application,3
+project_context,Document Management System,3
+project_context,Multi-purpose Business Portal,3
+project_context,Radford University Mobile App,3
+project_context,Ride Coordination/Carpool System,3
+project_context,BigBasket Grocery,3
+project_context,Travel Booking System,3
+project_context,Online Appointment Booking System,3
+project_context,Lab Management and Complaint System,2
+project_context,WebSystem,2
+project_context,Crafty Kids Corner App,2
+project_context,EDGE System,2
+project_context,Mobile Application,2
+project_context,Sensor Data System,2
+project_context,theaa.com Website,2
+project_context,Ola Cabs,2
+project_context,P-Uncertain (TUE-MAP),2
+project_context,DataEntryApp,1
+project_context,Doughnut Ordering and Delivery System,1
+project_context,Broker Application,1
+project_context,Digital Wellbeing/Health App,1
+project_context,Fitness/Workout App,1
+project_context,Gaming System,1
+project_context,Search System,1
+project_context,Video Content Delivery System,1

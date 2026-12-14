@@ -1,0 +1,6 @@
+rank,feature_id,feature_name,user_impact,business_value,validation_value,development_effort,technical_risk,preference_score
+1,F02,Pencatatan Pakan Harian,5,4,5,4,1,0.9500
+2,F01,Manajemen Kolam dan Siklus Budidaya,4,5,4,12,2,0.7350
+3,F03,Pencatatan Mortalitas Ikan,4,3,4,5,2,0.7050
+4,F05,Rekapitulasi Panen dan Biaya Produksi,3,5,3,8,3,0.6450
+5,F04,Pemantauan Pertumbuhan Ikan,4,3,3,7,2,0.6307

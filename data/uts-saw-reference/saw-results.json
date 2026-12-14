@@ -1,0 +1,219 @@
+{
+  "weights": {
+    "user_impact": 0.25,
+    "business_value": 0.25,
+    "validation_value": 0.2,
+    "development_effort": 0.15,
+    "technical_risk": 0.15
+  },
+  "features": [
+    {
+      "feature_id": "F01",
+      "feature_name": "Manajemen Kolam dan Siklus Budidaya",
+      "feature_description": "Mendaftarkan kolam, memulai dan mengakhiri siklus budidaya, mencatat metadata siklus (luas kolam, tanggal tebar, jumlah benih, rata-rata berat benih), serta menampilkan status siklus aktif per kolam.",
+      "user_impact": 4,
+      "business_value": 5,
+      "validation_value": 4,
+      "development_effort": 12,
+      "technical_risk": 2,
+      "assessment_rationale": "Fondasi struktural produk: seluruh fitur lain melekatkan catatannya pada siklus aktif, sehingga nilai bisnis paling tinggi meskipun petani hanya memakainya saat persiapan. Dampak harian langsung sedang karena manfaatnya dirasakan melalui fitur lain yang dibangun di atasnya. Ruang lingkupnya CRUD standar dengan transisi status, sehingga usaha paling besar namun risiko teknis tetap rendah.",
+      "assumptions": "Asumsi: petani kecil mengelola 1-10 kolam dengan satu siklus aktif per kolam; metadata siklus diinput manual satu kali per siklus. Estimasi: 12 orang-hari mencakup model data, CRUD kolam/siklus, transisi status, dan dasbor siklus aktif.",
+      "dependencies": []
+    },
+    {
+      "feature_id": "F02",
+      "feature_name": "Pencatatan Pakan Harian",
+      "feature_description": "Mencatat setiap pemberian pakan pada siklus aktif (tanggal, jenis pakan, perkiraan jumlah dalam kg, catatan singkat) dan menampilkan ringkasan pakan harian dan per siklus.",
+      "user_impact": 5,
+      "business_value": 4,
+      "validation_value": 5,
+      "development_effort": 4,
+      "technical_risk": 1,
+      "assessment_rationale": "Pemberian pakan adalah aktivitas petani dengan frekuensi tertinggi, sehingga alur pencatatan yang cepat memberi dampak harian terbesar dan menghasilkan sinyal adopsi paling jelas (penggunaan aktif harian) untuk validasi MVP. Ruang lingkup satu formulir ditambah satu daftar ringkasan, sehingga usaha paling kecil dan risiko teknis paling rendah dari kelima fitur.",
+      "assumptions": "Asumsi: petani melaporkan jumlah pakan secara mandiri dengan galat perkiraan sekitar +/-10%, yang masih dapat diterima pada tahap MVP; tanpa integrasi alat pakan otomatis atau sensor. Estimasi: 4 orang-hari untuk formulir pencatatan, riwayat, dan ringkasan harian.",
+      "dependencies": [
+        "F01"
+      ]
+    },
+    {
+      "feature_id": "F03",
+      "feature_name": "Pencatatan Mortalitas Ikan",
+      "feature_description": "Mencatat kejadian kematian ikan pada siklus aktif (jumlah ekor, dugaan penyebab, tanggal) serta menampilkan akumulasi mortalitas dan angka kelangsungan hidup (survival rate) indikatif.",
+      "user_impact": 4,
+      "business_value": 3,
+      "validation_value": 4,
+      "development_effort": 5,
+      "technical_risk": 2,
+      "assessment_rationale": "Peringatan dini atas kematian ikan melindungi modal petani, sehingga dampaknya tinggi dan bernilai untuk validasi: survival rate adalah metrik hasil yang menentukan apakah aplikasi benar-benar membantu. Nilai bisnis mandirinya lebih sempit dibanding fitur pakan atau rekap karena tidak langsung menghasilkan data yang dikonsumsi fitur lain, kecuali rekap. Usaha tetap kecil: satu formulir kejadian dan dua indikator.",
+      "assumptions": "Asumsi: jumlah kematian dilaporkan petani sebagai perkiraan; penyebut survival rate adalah jumlah benih yang ditebar pada catatan siklus (F01). Estimasi: 5 orang-hari termasuk indikator survival rate.",
+      "dependencies": [
+        "F01"
+      ]
+    },
+    {
+      "feature_id": "F04",
+      "feature_name": "Pemantauan Pertumbuhan Ikan",
+      "feature_description": "Mencatat hasil sampling berkala (jumlah ikan sampel, rata-rata berat dalam gram) dan menampilkan tren rata-rata berat tubuh ikan sepanjang siklus aktif.",
+      "user_impact": 4,
+      "business_value": 3,
+      "validation_value": 3,
+      "development_effort": 7,
+      "technical_risk": 2,
+      "assessment_rationale": "Data pertumbuhan membantu memutuskan waktu panen, sebuah keputusan operasional nyata, tetapi manfaatnya baru muncul setelah beberapa minggu akumulasi sampling, sehingga nilai validasinya pada awal MVP paling rendah di antara kriteria benefit. Grafik tren, statistik pertumbuhan per siklus, dan alur input sampling terpandu membuat pekerjaannya lebih banyak daripada fitur pencatatan biasa, tercermin pada estimasi usaha yang lebih besar.",
+      "assumptions": "Asumsi: petani melakukan sampling manual setiap 1-2 minggu dan mampu mengambil sampel yang representatif; MVP hanya menampilkan tren berat, tanpa analitik rasio konversi pakan. Estimasi: 7 orang-hari termasuk input sampling, grafik tren sederhana, dan statistik pertumbuhan per siklus.",
+      "dependencies": [
+        "F01"
+      ]
+    },
+    {
+      "feature_id": "F05",
+      "feature_name": "Rekapitulasi Panen dan Biaya Produksi",
+      "feature_description": "Pada akhir siklus, merangkum total jumlah dan biaya pakan, catatan mortalitas, biomassa panen (diinput manual), serta perkiraan biaya pakan per kilogram ikan panen.",
+      "user_impact": 3,
+      "business_value": 5,
+      "validation_value": 3,
+      "development_effort": 8,
+      "technical_risk": 3,
+      "assessment_rationale": "Rekap menguji langsung hipotesis bisnis inti (apakah satu siklus menguntungkan), sehingga nilai bisnisnya paling tinggi, setara dengan fondasi siklus. Dipakai hanya beberapa kali per siklus sehingga dampak hariannya sedang, dan umpan balik validasi baru datang di akhir siklus, bukan dalam hitungan hari. Agregasi data dari tiga fitur di hulunya menjadikannya usaha terbesar kedua dengan risiko teknis tertinggi (kelengkapan data bergantung pada konsistensi pemakaian F02 dan F03).",
+      "assumptions": "Asumsi: harga pakan diinput manual per jenis pakan; model biaya MVP mencakup biaya pakan dan benih saja (tenaga kerja dan energi di luar cakupan); jumlah panen dan harga jual diinput manual saat panen. Estimasi: 8 orang-hari untuk logika agregasi, input panen manual, dan tampilan rekap.",
+      "dependencies": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    }
+  ],
+  "maxima": {
+    "user_impact": 5,
+    "business_value": 5,
+    "validation_value": 5
+  },
+  "minima": {
+    "development_effort": 4,
+    "technical_risk": 1
+  },
+  "results": [
+    {
+      "feature_id": "F02",
+      "normalized": {
+        "user_impact": 1.0,
+        "business_value": 0.8,
+        "validation_value": 1.0,
+        "development_effort": 1.0,
+        "technical_risk": 1.0
+      },
+      "preference_score": 0.95
+    },
+    {
+      "feature_id": "F01",
+      "normalized": {
+        "user_impact": 0.8,
+        "business_value": 1.0,
+        "validation_value": 0.8,
+        "development_effort": 0.333333,
+        "technical_risk": 0.5
+      },
+      "preference_score": 0.735
+    },
+    {
+      "feature_id": "F03",
+      "normalized": {
+        "user_impact": 0.8,
+        "business_value": 0.6,
+        "validation_value": 0.8,
+        "development_effort": 0.8,
+        "technical_risk": 0.5
+      },
+      "preference_score": 0.705
+    },
+    {
+      "feature_id": "F05",
+      "normalized": {
+        "user_impact": 0.6,
+        "business_value": 1.0,
+        "validation_value": 0.6,
+        "development_effort": 0.5,
+        "technical_risk": 0.333333
+      },
+      "preference_score": 0.645
+    },
+    {
+      "feature_id": "F04",
+      "normalized": {
+        "user_impact": 0.8,
+        "business_value": 0.6,
+        "validation_value": 0.6,
+        "development_effort": 0.571429,
+        "technical_risk": 0.5
+      },
+      "preference_score": 0.630714
+    }
+  ],
+  "ranked": [
+    {
+      "feature_id": "F02",
+      "feature_name": "Pencatatan Pakan Harian",
+      "normalized": {
+        "user_impact": 1.0,
+        "business_value": 0.8,
+        "validation_value": 1.0,
+        "development_effort": 1.0,
+        "technical_risk": 1.0
+      },
+      "preference_score": 0.95,
+      "rank": 1
+    },
+    {
+      "feature_id": "F01",
+      "feature_name": "Manajemen Kolam dan Siklus Budidaya",
+      "normalized": {
+        "user_impact": 0.8,
+        "business_value": 1.0,
+        "validation_value": 0.8,
+        "development_effort": 0.333333,
+        "technical_risk": 0.5
+      },
+      "preference_score": 0.735,
+      "rank": 2
+    },
+    {
+      "feature_id": "F03",
+      "feature_name": "Pencatatan Mortalitas Ikan",
+      "normalized": {
+        "user_impact": 0.8,
+        "business_value": 0.6,
+        "validation_value": 0.8,
+        "development_effort": 0.8,
+        "technical_risk": 0.5
+      },
+      "preference_score": 0.705,
+      "rank": 3
+    },
+    {
+      "feature_id": "F05",
+      "feature_name": "Rekapitulasi Panen dan Biaya Produksi",
+      "normalized": {
+        "user_impact": 0.6,
+        "business_value": 1.0,
+        "validation_value": 0.6,
+        "development_effort": 0.5,
+        "technical_risk": 0.333333
+      },
+      "preference_score": 0.645,
+      "rank": 4
+    },
+    {
+      "feature_id": "F04",
+      "feature_name": "Pemantauan Pertumbuhan Ikan",
+      "normalized": {
+        "user_impact": 0.8,
+        "business_value": 0.6,
+        "validation_value": 0.6,
+        "development_effort": 0.571429,
+        "technical_risk": 0.5
+      },
+      "preference_score": 0.630714,
+      "rank": 5
+    }
+  ]
+}

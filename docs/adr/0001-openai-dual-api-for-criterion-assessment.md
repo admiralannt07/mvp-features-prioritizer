@@ -1,0 +1,3 @@
+# Separate language generation from criterion assessment
+
+The app will use the Responses API for brief interpretation, evidence-grounded feature proposals, explanations, and structured numeric Development Effort estimates in person-days; the Decisions API will estimate only the four rubric-based criteria (User Impact, Business Value, Validation Value, and Technical Risk). Users can review or edit both kinds of estimates. The deterministic Python SAW engine remains responsible for per-criterion normalization, weighting, final scores, and ranking; this adds endpoint and usage complexity in exchange for clearer typed assessments without delegating aggregation to a model. Person-day values are not mapped to the 1–5 rubric.

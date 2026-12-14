@@ -1,0 +1,29 @@
+{
+  "source_files": {
+    "primary": "After Processing.csv",
+    "verification": "After Preprocessing.csv"
+  },
+  "input": {
+    "input_rows": 8854,
+    "retained_source_rows": 8854
+  },
+  "verification": {
+    "verification_rows": 8854
+  },
+  "curation": {
+    "retained_records": 8796,
+    "duplicate_groups_merged": 58,
+    "primary_rows_without_verification_match": 1,
+    "max_requirement_words": 100
+  },
+  "validation": {
+    "status": "PASS",
+    "errors": []
+  },
+  "notes": [
+    "The source has no Dat_ID column; dat_id is null rather than fabricated.",
+    "The source has no explicit domain or target_user columns; domain uses the source Project Name as the closest product-context label, and target_user is null.",
+    "The source Class column is preserved as requirement_type without reinterpretation.",
+    "D1-D5 are source dataset labels; project_context distribution is also written separately."
+  ]
+}
